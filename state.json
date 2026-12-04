@@ -1,4 +1,9 @@
 {
-  "offset": 86195364,
-  "users": {}
+  "offset": 86195372,
+  "users": {
+    "nthh": {
+      "status": "unknown",
+      "detail": "Instagram limited or blocked the request (HTTP 429)"
+    }
+  }
 }
